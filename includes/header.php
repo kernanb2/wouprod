@@ -13,35 +13,31 @@
 </head>
 <body>
 
-<!-- ─── HEADER / NAV ─── -->
+<!-- ─── UTILITY BAR ─── -->
+<div class="util-bar">
+  <a href="#">Apply</a>
+  <a href="#">Portal</a>
+  <a href="#">Give</a>
+  <span class="util-lang">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+    EN
+  </span>
+</div>
+
+<!-- ─── MAIN HEADER ─── -->
 <header class="site-header" id="site-header">
   <div class="header-inner">
     <a class="header-logo" href="<?= SITE_URL ?>">
-      <img src="<?= img('logo.png') ?>" alt="Western Oregon University" width="220">
+      <img src="<?= img('logo.png') ?>" alt="Western Oregon University">
     </a>
-    <nav class="header-nav" aria-label="Primary navigation">
-      <ul class="nav-list">
-        <li class="nav-item has-dropdown">
-          <a href="#">Academics <span class="nav-arrow">&#8964;</span></a>
-        </li>
-        <li class="nav-item has-dropdown">
-          <a href="#">Admissions <span class="nav-arrow">&#8964;</span></a>
-        </li>
-        <li class="nav-item has-dropdown">
-          <a href="#">Student Life <span class="nav-arrow">&#8964;</span></a>
-        </li>
-        <li class="nav-item has-dropdown">
-          <a href="#">About <span class="nav-arrow">&#8964;</span></a>
-        </li>
-        <li class="nav-item has-dropdown">
-          <a href="#">Alumni &amp; Giving <span class="nav-arrow">&#8964;</span></a>
-        </li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <a class="btn-apply" href="#">Apply</a>
-      <button class="btn-search" aria-label="Search">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="5.75" stroke="currentColor" stroke-width="1.8"/><line x1="13.0" y1="13.0" x2="18" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <div class="header-right">
+      <button class="btn-search-text" aria-label="Search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        SEARCH
+      </button>
+      <button class="btn-menu" aria-label="Main menu">
+        <div class="hamburger"><span></span><span></span><span></span></div>
+        MENU
       </button>
     </div>
   </div>
