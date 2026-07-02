@@ -1,0 +1,9 @@
+{
+  "name": "wouprod-scripts",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0"
+  }
+}
